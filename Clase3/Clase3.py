@@ -20,7 +20,7 @@ def suma(num1: int, num2: int) -> Optional[int]:
 
     """hacer algo"""
     
-suma(1,1)
+""" suma(1,1)
 
 frutas: List[str] = ["Manzana","Frutilla","Mandarina"]
 estudiante: Dict[str, str, int] = {
@@ -28,4 +28,4 @@ estudiante: Dict[str, str, int] = {
     "curso":"6to",
     "edad": 17
 }
-print(estudiante)
+print(estudiante) """
